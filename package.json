@@ -11,7 +11,7 @@
   "dependencies": {
     "chart.js": "^4.4.9",
     "date-fns": "^4.1.0",
-    "mongoose": "^8.13.2",
+    "mongoose": "^8.22.1",
     "next": "15.3.0",
     "papaparse": "^5.5.2",
     "react": "^19.0.0",
